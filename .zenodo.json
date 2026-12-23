@@ -1,0 +1,12 @@
+{
+  "title": "STPyramid research software for affine regional archives and exact sparse matrix recovery",
+  "creators": [
+    {
+      "name": "Zhang, Tian",
+      "affiliation": "Tsinghua University"
+    }
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "version": "0.3.0-rc.1"
+}

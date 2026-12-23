@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.dll
+*.npz
+*.h5ad
+*.tif
+*.csv
+*.log
+oracles/
+numba/
+example/
+toy_*/
